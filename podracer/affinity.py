@@ -1,6 +1,6 @@
 import numpy as np
 import sklearn.cluster
-from fuzzywuzzy import fuzz
+from thefuzz import fuzz
 
 
 def distance(k1, k2):

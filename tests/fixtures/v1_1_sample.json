@@ -1,0 +1,46 @@
+{
+  "@id": "https://example.gov/data.json",
+  "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+  "dataset": [
+    {
+      "title": "Public Health Dataset",
+      "identifier": "ph-001",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "programCode": ["009:000"],
+      "bureauCode": ["009:10"],
+      "accessLevel": "public",
+      "contactPoint": {
+        "fn": "Alice Smith",
+        "hasEmail": "mailto:alice@example.gov"
+      },
+      "publisher": {
+        "name": "Health Office",
+        "subOrganizationOf": {
+          "name": "Example Department"
+        }
+      },
+      "landingPage": "https://example.gov/datasets/ph-001",
+      "keyword": ["health", "public health"],
+      "distribution": [
+        {
+          "title": "CSV Download",
+          "downloadURL": "https://example.gov/downloads/ph-001.csv"
+        }
+      ]
+    },
+    {
+      "title": "Climate Dataset",
+      "identifier": "cl-001",
+      "accessLevel": "public",
+      "contactPoint": {
+        "fn": "Bob Jones",
+        "hasEmail": "mailto:bob@example.gov"
+      },
+      "publisher": {
+        "name": "Example Department"
+      },
+      "keyword": ["climate"],
+      "distribution": []
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "@id": "https://example.gov/v3/data.json",
+  "conformsTo": {
+    "@id": "https://resources.data.gov/dcat-us/3.0.0",
+    "@type": "Standard",
+    "title": "DCAT-US 3.0"
+  },
+  "dataset": [
+    {
+      "title": "Air Quality Observations",
+      "description": "Hourly air quality monitoring readings.",
+      "identifier": {
+        "@type": "Identifier",
+        "schemaAgency": "EPA",
+        "notation": "AQ-2026",
+        "version": "1.0"
+      },
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "contactPoint": [
+        {
+          "fn": "Air Team",
+          "hasEmail": "mailto:air@example.gov"
+        },
+        {
+          "fn": "Open Data Team",
+          "hasEmail": "mailto:data@example.gov"
+        }
+      ],
+      "publisher": {
+        "name": "Air Division",
+        "subOrganizationOf": {
+          "name": "Environment Agency"
+        }
+      },
+      "landingPage": {
+        "title": "Air Quality Landing Page",
+        "accessURL": "https://example.gov/datasets/aq-2026"
+      },
+      "describedBy": {
+        "title": "Data Dictionary",
+        "downloadURL": "https://example.gov/schemas/aq-2026.json"
+      },
+      "accessRestriction": [
+        {
+          "restrictionStatus": {
+            "prefLabel": "Unrestricted"
+          }
+        }
+      ],
+      "useRestriction": [
+        {
+          "restrictionStatus": "No Restrictions"
+        }
+      ],
+      "keyword": ["air quality", "environment"],
+      "distribution": [
+        {
+          "title": "AQ CSV",
+          "downloadURL": "https://example.gov/downloads/aq-2026.csv",
+          "describedBy": {
+            "title": "CSV Schema",
+            "downloadURL": "https://example.gov/schemas/aq-csv.json"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Restricted Census Sample",
+      "description": "Sample dataset with nullable recommended fields.",
+      "identifier": "shared-id-1",
+      "license": null,
+      "contactPoint": {
+        "fn": "Privacy Officer",
+        "hasEmail": "mailto:privacy@example.gov"
+      },
+      "publisher": null,
+      "keyword": null,
+      "distribution": null,
+      "accessRestriction": [
+        {
+          "restrictionStatus": "Restricted - Fully"
+        }
+      ],
+      "cuiRestriction": {
+        "cuiBannerMarking": "CUI//SP-PRVCY",
+        "designationIndicator": "OMB"
+      }
+    }
+  ],
+  "datasetSeries": [
+    {
+      "title": "Annual Census Series",
+      "description": "Collection of annual releases.",
+      "seriesMember": [
+        {
+          "title": "Census 2025",
+          "description": "Annual release for 2025.",
+          "identifier": "shared-id-1",
+          "contactPoint": {
+            "fn": "Census Desk",
+            "hasEmail": "mailto:census@example.gov"
+          },
+          "publisher": {
+            "name": "Census Bureau"
+          },
+          "keyword": ["census"],
+          "distribution": []
+        }
+      ]
+    }
+  ],
+  "service": [
+    {
+      "title": "Air Quality API",
+      "endpointURL": [
+        "https://api.example.gov/air/v1",
+        "https://api.example.gov/air/v2"
+      ],
+      "endpointDescription": "https://api.example.gov/air/openapi.json",
+      "contactPoint": {
+        "fn": "API Support",
+        "hasEmail": "mailto:api@example.gov"
+      },
+      "publisher": {
+        "name": "Environment Agency"
+      },
+      "keyword": ["api", "air quality"],
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ]
+}
